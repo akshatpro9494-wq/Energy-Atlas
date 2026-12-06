@@ -4,18 +4,18 @@ import {
   auditAiNumericalClaims,
   buildAiPromptMessages,
   type NonIdentifyingAiPayload,
-} from '../engine/aiValidation';
+} from '../engine/aiValidation.js';
 import type {
   AiAnalyzeApiResponse,
   AiConceptId,
   AiStatusResponse,
   AiTaskType,
   AppLanguage,
-} from '../types/energy';
+} from '../types/energy.js';
 import {
   createSlidingWindowRateLimiter,
   type RateLimitResult,
-} from './rateLimit';
+} from './rateLimit.js';
 
 export { createSlidingWindowRateLimiter, type RateLimitResult };
 
